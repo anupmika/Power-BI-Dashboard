@@ -33,8 +33,8 @@ It transforms raw e-commerce data into actionable business insights — helping 
 ---
 
 ## 🛠️ Tools & Technologies  
-- *Tool Used:* Power BI / Tableau / Excel (choose your tool)  
-- *Data Source:* E-Commerce Sales Dataset (CSV / Excel / SQL)  
+- *Tool Used:* Power BI 
+- *Data Source:* E-Commerce Sales Dataset ( Excel )  
 - *Skills Applied:*  
   - Data Cleaning  
   - Data Visualization  
