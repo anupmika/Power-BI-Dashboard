@@ -44,9 +44,7 @@ It transforms raw e-commerce data into actionable business insights — helping 
 ---
 
 ## 📷 Dashboard Preview  
-![Dashboard Preview]
-(Dashboard%20Image.png)
-
+![Dashboard Preview](https://github.com/anupmika/Power-BI-Dashboard/blob/main/Dashboard%20Image.png?raw=true)  
 
 
 
